@@ -40,4 +40,3 @@ for (const scenario of scenarios) {
     assert.deepEqual(comparableInvoice(invoiceFigures), comparableCheckout(checkoutFigures));
   });
 }
-

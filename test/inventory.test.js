@@ -48,6 +48,3 @@ test('cancelling pending order restores stock once and leaves unrelated reservat
   assert.equal(orders.cancel(db, order.id, 'again').ok, false);
   assert.deepEqual({ stock: p.stock, reserved: p.reserved }, { stock: 4, reserved: 1 });
 });
-
-
-
